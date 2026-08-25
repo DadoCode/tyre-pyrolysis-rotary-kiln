@@ -41,15 +41,15 @@ parametric_analysis
 ## Repository Contents
 
 ```
-├── src/                      # Source code
-│   ├── Benchmark.m           # Wall-heated model
-│   ├── SusceptorModel.m      # Induction-heated model
-│   ├── runSusceptorModel.m   # Function wrapper
-│   └── parametric_analysis.m # Parametric studies
-├── examples/                 # Usage examples
-│   └── run_example.m         # Simple example
-└── docs/                     # Documentation
-    └── Abadi-2025-final_thesis.pdf
+├── src/
+│   ├── Benchmark.m
+│   ├── SusceptorModel.m
+│   ├── runSusceptorModel.m
+│   └── parametric_analysis.m
+├── examples/
+│   └── run_example.m
+├── LICENSE
+└── README.md
 ```
 
 ## Key Results
