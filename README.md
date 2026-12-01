@@ -15,15 +15,13 @@ This repository contains MATLAB code for modeling tyre waste pyrolysis in rotary
 ### The two heating approaches
 
 ```mermaid
-flowchart TB
-    subgraph B["Benchmark model: indirect wall heating"]
-        direction LR
-        B1["External wall held at 650 C"] --> B2["Heat conducts through the wall"] --> B3["Tyre material heated in the kiln"]
-    end
-    subgraph S["Susceptor model: induction-heated carriers"]
-        direction LR
-        S1["Induction heats<br/>steel spheres"] --> S2["Spheres enter at 1250 C"] --> S3["Direct contact heat transfer<br/>to the tyre material"]
-    end
+flowchart LR
+    T["Waste tyre feed"] --> W1["Benchmark: external wall<br/>held at 650 C"]
+    W1 --> W2["Heat conducts<br/>through the wall"]
+    W2 --> K["Pyrolysis in the<br/>rotary kiln"]
+    T --> S1["Susceptor: induction<br/>heats steel spheres"]
+    S1 --> S2["Spheres at 1250 C<br/>mix with the tyre"]
+    S2 --> K
 ```
 
 ## Quick Start
