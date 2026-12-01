@@ -12,6 +12,20 @@ This repository contains MATLAB code for modeling tyre waste pyrolysis in rotary
 - **Benchmark Model**: Conventional indirect wall heating
 - **Susceptor Model**: Novel induction-heated stainless steel spheres as internal heat carriers
 
+### The two heating approaches
+
+```mermaid
+flowchart TB
+    subgraph B["Benchmark model: indirect wall heating"]
+        direction LR
+        B1["External wall held at 650 C"] --> B2["Heat conducts through the wall"] --> B3["Tyre material heated in the kiln"]
+    end
+    subgraph S["Susceptor model: induction-heated carriers"]
+        direction LR
+        S1["Induction heats<br/>steel spheres"] --> S2["Spheres enter at 1250 C"] --> S3["Direct contact heat transfer<br/>to the tyre material"]
+    end
+```
+
 ## Quick Start
 
 ### Requirements
@@ -59,6 +73,10 @@ parametric_analysis
 | Outlet Temperature | 649.8°C | 686.9°C |
 | Final Conversion | 100% | 88.5% |
 | Specific Energy | 1400 kJ/kg | 1270 kJ/kg |
+
+![Benchmark and susceptor results compared](images/model_comparison.png)
+
+The susceptor model reaches a higher outlet temperature with lower specific energy, at the cost of a lower final conversion in the simulated case.
 
 ## Models Description
 
